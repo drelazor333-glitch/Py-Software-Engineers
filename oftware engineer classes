@@ -1,0 +1,28 @@
+[33mb008f70[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m Initial commit: Add software engineer classes
+[33m3e007e1[m[33m ([m[1;31morigin/master[m[33m, [m[1;31morigin/HEAD[m[33m)[m Bump Python to 3.14
+[33me778c21[m Merge pull request #1746 from Serhii-Leonenko/update_checklist_to_improve_ai_review
+[33m3f4d20c[m updated checklist.md
+[33m4bdb0f0[m Merge pull request #1249 from Arsen-hrynevych/master
+[33m96991a6[m Update README.md
+[33me2319f9[m Update README.md
+[33mac84db5[m Added point about overriding __init__ with no additional logic
+[33m255c28e[m Add comments in examples
+[33m21d2d6e[m Fix name typo
+[33m32be508[m Update requirements.txt
+[33mc7ec9d5[m Update .flake8
+[33m037aeea[m Update test_main.py
+[33mf2d4216[m Merge pull request #148 from mate-academy/add-checklist
+[33mde3c69b[m added checklist and type annotations
+[33m5962b9c[m Update README.md
+[33m9baeb74[m Update test.yml
+[33m29fcbb2[m Merge pull request #68 from mate-academy/add_timeout
+[33m318bf95[m[33m ([m[1;31morigin/add_timeout[m[33m)[m add timeout on the tests
+[33mb64ac5b[m Merge pull request #60 from mate-academy/fix-typos
+[33m8ec66dd[m[33m ([m[1;31morigin/fix-typos[m[33m)[m Update readme, fix typos
+[33m9abdfec[m Merge pull request #24 from mate-academy/py_software_engineers_upd_flake
+[33mbca1fc6[m[33m ([m[1;31morigin/py_software_engineers_upd_flake[m[33m)[m add exclude venv and tests in .flake8
+[33m03b7448[m Merge pull request #1 from mate-academy/add-task
+[33md935cc2[m[33m ([m[1;31morigin/add-task[m[33m)[m Change `http://127.0.0.1:8000` -> `http://127.0.0.1:8000`
+[33mdfdd345[m Fix typo
+[33m0227da2[m Add task
+[33m2ff3f8b[m Initial commit

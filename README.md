@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Py Software Engineers
 
 **Please note:** read [the guideline](https://github.com/mate-academy/py-task-guideline/blob/main/README.md)
@@ -115,3 +116,6 @@ full_stack_dev.create_web_application()
 ```
 
 ### Note: Check your code using this [checklist](checklist.md) before pushing your solution.
+=======
+# Py-Software-Engineers
+>>>>>>> 6bb57958d1828e26bcbe0bc705a74c65f06463b7
